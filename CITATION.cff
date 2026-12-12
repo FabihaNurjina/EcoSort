@@ -1,0 +1,18 @@
+
+cff-version: 1.2.0
+message: "Please cite EcoSort when using this software."
+title: "EcoSort: An AI-Powered Waste Classification Web Application"
+type: software
+authors:
+  - family-names: "Nurjina"
+    given-names: "Fabiha"
+version: 1.0.0
+repository-code: "https://github.com/FabihaNurjina/EcoSort"
+license: MIT
+keywords:
+  - Artificial Intelligence
+  - Machine Learning
+  - Computer Vision
+  - Waste Classification
+  - Environmental Sustainability
+  - Recycling
